@@ -38,8 +38,8 @@ A motorcycle manufacturer ran 200 closed-course calibration tests across a range
 | Peak predicted MPG | ~38.3 |
 | Adjusted R² (log scale) | 0.974 |
 | R² (back-transformed, original MPG scale) | ~0.96 |
-| Holdout RMSE | ~1.93 MPG |
-| In-sample RMSE | ~1.69 MPG |
+| test RMSE | ~1.9 MPG |
+| train RMSE | ~1.7 MPG |
 
 ## Tools
 
