@@ -24,7 +24,7 @@ A motorcycle manufacturer ran 200 closed-course calibration tests across a range
 
 ```
 ├── README.md
-├── mpg.txt                          # raw calibration data (Speed, MPG)
+├── mpg.txt                          # raw data (Speed, MPG)
 ├── A4-code.R                        # full analysis: cleaning, modeling, validation, plots
 ├── fuel-efficiency-case-study.md    # written case study / findings report
 
